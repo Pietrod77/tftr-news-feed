@@ -1,22 +1,6 @@
 {
-  "updated": "2026-11-29T21:08:01.848606",
+  "updated": "2026-12-01T03:31:05.697519",
   "items": [
-    {
-      "url": "https://www.just-style.com/interviews/what-the-fabric-act-could-mean-for-us-fashion-brands/",
-      "source": "Just Style",
-      "headline": "New US bill could reshape accountability for domestic fashion manufacturing",
-      "blurb": "Design teams may need to audit and document labor practices across US supply chains if the FABRIC Act passes.",
-      "published": "Wed, 25 Nov 2026 11:41:30 +0000",
-      "added": "2026-11-25"
-    },
-    {
-      "url": "https://wwd.com/sourcing-journal/sustainability/bangladesh-minimum-wage-increase-garment-workers-1239466520/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Bangladesh Minimum Wage Increase Fails to Bridge Worker-Maker Divide",
-      "blurb": "Brands face pressure to absorb costs as the modest raise creates friction across supply chains.",
-      "published": "Wed, 25 Nov 2026 22:58:46 +0000",
-      "added": "2026-11-26"
-    },
     {
       "url": "https://wwd.com/fashion-news/fashion-scoops/rh-skiwear-collection-thermore-padding-1239466890/",
       "source": "WWD",
@@ -40,6 +24,22 @@
       "blurb": "Understanding sector challenges helps design teams anticipate supply chain shifts and service standards affecting production timelines.",
       "published": "Thu, 26 Nov 2026 15:14:10 +0000",
       "added": "2026-11-27"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/sj-denim/everdye-joins-denim-deals-circular-mission-sustainable-dye-1239470059/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "EverDye Partners With Denim Deal to Strengthen Circular Supply Chain",
+      "blurb": "Design teams gain access to sustainable dyeing solutions, reducing environmental impact while maintaining quality standards for denim collections.",
+      "published": "Mon, 30 Nov 2026 20:46:38 +0000",
+      "added": "2026-12-01"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/trade/cbp-textile-supply-chain-traceability-origin-verification-1239466440/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "U.S. Customs Tightens Raw Material Verification Requirements",
+      "blurb": "Design teams must now document fiber origins more rigorously to clear U.S. ports.",
+      "published": "Mon, 30 Nov 2026 16:09:34 +0000",
+      "added": "2026-12-01"
     }
   ]
 }
