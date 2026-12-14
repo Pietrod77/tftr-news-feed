@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-13T05:00:22.367051",
+  "updated": "2026-12-14T04:06:21.540163",
   "items": [
-    {
-      "url": "https://wwd.com/sourcing-journal/sustainability/northwestern-nylanova-nylon-chemical-textile-recycling-1239488830/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "New Catalyst Method Could Slash Nylon Recycling Costs",
-      "blurb": "Enables brands to recover nylon from elastane blends, lowering production costs while meeting sustainability targets.",
-      "published": "Thu, 10 Dec 2026 16:00:00 +0000",
-      "added": "2026-12-11"
-    },
-    {
-      "url": "https://wwd.com/sourcing-journal/industry-news/textile-wastewater-microfiber-pollution-tmc-zdhc-1239489418/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Existing Tests Can Monitor Microfiber Emissions at Mills",
-      "blurb": "Design teams can now leverage established wastewater protocols to verify supplier compliance without waiting for new testing infrastructure.",
-      "published": "Fri, 11 Dec 2026 19:00:00 +0000",
-      "added": "2026-12-12"
-    },
     {
       "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/denim-vs-leggings-what-women-want-trends-1239486349/",
       "source": "Sourcing Journal (WWD)",
@@ -40,6 +24,22 @@
       "blurb": "New facility will produce 700 metric tons of recycled polyester annually, expanding sustainable fiber options for brands.",
       "published": "Fri, 11 Dec 2026 16:00:00 +0000",
       "added": "2026-12-13"
+    },
+    {
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-green-claims-mass-balance-1239492854/",
+      "source": "WWD",
+      "headline": "Crocs' Sustainability Claims Face Lab Scrutiny",
+      "blurb": "Independent testing challenges material composition claims, signaling need for stricter verification standards in eco-focused product development.",
+      "published": "Mon, 14 Dec 2026 00:00:00 +0000",
+      "added": "2026-12-14"
+    },
+    {
+      "url": "https://www.just-style.com/news/euratex-eu-china-textile-imports/",
+      "source": "Just Style",
+      "headline": "EU textile industry warns of Chinese import surge amid price pressure",
+      "blurb": "Design teams should monitor potential tariff changes that could shift sourcing costs and fabric availability.",
+      "published": "Fri, 11 Dec 2026 11:37:25 +0000",
+      "added": "2026-12-14"
     }
   ]
 }
