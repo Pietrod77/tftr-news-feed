@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-15T10:32:15.964727",
+  "updated": "2026-12-16T06:18:57.201652",
   "items": [
-    {
-      "url": "https://wwd.com/sourcing-journal/fashion-features/sixone-textile-recycling-northx-funding-demo-plant-1239490765/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Canadian Recycler Sixone Gets Funding Boost for Textile Recycling",
-      "blurb": "New facility will produce 700 metric tons of recycled polyester annually, expanding sustainable fiber options for brands.",
-      "published": "Fri, 11 Dec 2026 16:00:00 +0000",
-      "added": "2026-12-13"
-    },
-    {
-      "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-green-claims-mass-balance-1239492854/",
-      "source": "WWD",
-      "headline": "Crocs' Sustainability Claims Face Lab Scrutiny",
-      "blurb": "Independent testing challenges material composition claims, signaling need for stricter verification standards in eco-focused product development.",
-      "published": "Mon, 14 Dec 2026 00:00:00 +0000",
-      "added": "2026-12-14"
-    },
     {
       "url": "https://www.just-style.com/news/euratex-eu-china-textile-imports/",
       "source": "Just Style",
@@ -40,6 +24,22 @@
       "blurb": "Design teams should monitor sourcing shifts as brands adjust manufacturing footprints to manage production expenses and maintain competitiveness.",
       "published": "Mon, 14 Dec 2026 16:00:00 +0000",
       "added": "2026-12-15"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/industry-news/global-fashion-agenda-textile-epr-waste-regulations-1239498956/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "Textile EPR Rules Expand Globally, Creating Compliance Complexity",
+      "blurb": "Design teams must now navigate divergent waste regulations across markets, affecting material selection and production planning.",
+      "published": "Tue, 15 Dec 2026 20:42:43 +0000",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/sj-denim/agi-denim-g-star-living-ink-algae-black-pigment-1239493534/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "Denim Brands Adopt Seaweed-Based Black Dye Alternative",
+      "blurb": "Sustainable pigment option reduces reliance on petroleum-derived colorants without reformulating production processes.",
+      "published": "Tue, 15 Dec 2026 19:00:00 +0000",
+      "added": "2026-12-16"
     }
   ]
 }
