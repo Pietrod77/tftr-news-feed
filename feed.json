@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-16T06:18:57.201652",
+  "updated": "2026-12-16T21:30:14.184053",
   "items": [
-    {
-      "url": "https://www.just-style.com/news/euratex-eu-china-textile-imports/",
-      "source": "Just Style",
-      "headline": "EU textile industry warns of Chinese import surge amid price pressure",
-      "blurb": "Design teams should monitor potential tariff changes that could shift sourcing costs and fabric availability.",
-      "published": "Fri, 11 Dec 2026 11:37:25 +0000",
-      "added": "2026-12-14"
-    },
-    {
-      "url": "https://wwd.com/sourcing-journal/trade/india-us-interim-trade-deal-access-apparel-textiles-footwear-1239498165/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "India-US Provisional Trade Agreement May Expand Apparel & Textile Options",
-      "blurb": "Design teams could gain access to new Indian suppliers and cost-effective sourcing alternatives for production.",
-      "published": "Tue, 15 Dec 2026 00:06:28 +0000",
-      "added": "2026-12-15"
-    },
     {
       "url": "https://wwd.com/sourcing-journal/sj-denim/mavi-denim-sourcing-turkey-manufacturing-costs-1239491814/",
       "source": "Sourcing Journal (WWD)",
@@ -39,6 +23,22 @@
       "headline": "Denim Brands Adopt Seaweed-Based Black Dye Alternative",
       "blurb": "Sustainable pigment option reduces reliance on petroleum-derived colorants without reformulating production processes.",
       "published": "Tue, 15 Dec 2026 19:00:00 +0000",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/cotton-personal-care-hygiene-products-1239497613/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "Beyond Apparel: Cotton's Hidden Role in Consumer Products",
+      "blurb": "Understanding cotton's versatility in nonwoven applications expands material sourcing options and sustainability narratives for product developers.",
+      "published": "Wed, 16 Dec 2026 17:00:00 +0000",
+      "added": "2026-12-16"
+    },
+    {
+      "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/",
+      "source": "Just Style",
+      "headline": "Industry pushes EU for mandatory microplastic limits on synthetics",
+      "blurb": "Design teams must anticipate stricter fiber regulations; material selection and product specs will need adjustment.",
+      "published": "Wed, 16 Dec 2026 10:28:09 +0000",
       "added": "2026-12-16"
     }
   ]
