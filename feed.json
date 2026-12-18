@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-17T18:12:03.153266",
+  "updated": "2026-12-18T17:58:09.408010",
   "items": [
-    {
-      "url": "https://wwd.com/sourcing-journal/sj-denim/agi-denim-g-star-living-ink-algae-black-pigment-1239493534/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Denim Brands Adopt Seaweed-Based Black Dye Alternative",
-      "blurb": "Sustainable pigment option reduces reliance on petroleum-derived colorants without reformulating production processes.",
-      "published": "Tue, 15 Dec 2026 19:00:00 +0000",
-      "added": "2026-12-16"
-    },
-    {
-      "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/cotton-personal-care-hygiene-products-1239497613/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Beyond Apparel: Cotton's Hidden Role in Consumer Products",
-      "blurb": "Understanding cotton's versatility in nonwoven applications expands material sourcing options and sustainability narratives for product developers.",
-      "published": "Wed, 16 Dec 2026 17:00:00 +0000",
-      "added": "2026-12-16"
-    },
     {
       "url": "https://www.just-style.com/news/eu-fashion-microplastic-rules/",
       "source": "Just Style",
@@ -40,6 +24,22 @@
       "blurb": "New $16M manufacturing initiative expands production capacity with 1.5M pairs planned, offering sourcing opportunities for brands.",
       "published": "Thu, 17 Dec 2026 10:18:53 +0000",
       "added": "2026-12-17"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/industry-news/eu-commission-fashion-dpp-espr-public-consultation-1239504550/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "EU Textiles Regulation Enters Public Comment Phase",
+      "blurb": "Design teams must prepare for mandatory product passport requirements and new disclosure standards coming to EU markets.",
+      "published": "Thu, 17 Dec 2026 21:09:54 +0000",
+      "added": "2026-12-18"
+    },
+    {
+      "url": "https://www.just-style.com/news/itmf-textile-industry-demand/",
+      "source": "Just Style",
+      "headline": "Textile sector faces continued slowdown amid demand challenges",
+      "blurb": "Design teams should prepare for extended lead times and prioritize efficient sourcing as production capacity remains constrained.",
+      "published": "Fri, 18 Dec 2026 10:12:44 +0000",
+      "added": "2026-12-18"
     }
   ]
 }
