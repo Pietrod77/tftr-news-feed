@@ -1,22 +1,6 @@
 {
-  "updated": "2026-12-22T19:48:20.367738",
+  "updated": "2026-12-23T19:26:41.562572",
   "items": [
-    {
-      "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771/",
-      "source": "WWD",
-      "headline": "King Opens Luxury Design Showcase at Manhattan Townhouse",
-      "blurb": "Italian craftsmanship and artisanal materials inspire a new reference point for high-end product development and aesthetic direction.",
-      "published": "Sun, 20 Dec 2026 17:07:31 +0000",
-      "added": "2026-12-20"
-    },
-    {
-      "url": "https://wwd.com/sourcing-journal/industry-news/army-pfas-free-military-textiles-1239508317/",
-      "source": "Sourcing Journal (WWD)",
-      "headline": "Military Textile Innovation: Army Pursues PFAS-Free Materials",
-      "blurb": "Designers should monitor emerging military-grade fabric tech as performance standards shift toward sustainable, safer alternatives.",
-      "published": "Mon, 21 Dec 2026 19:15:29 +0000",
-      "added": "2026-12-21"
-    },
     {
       "url": "https://wwd.com/sourcing-journal/sj-denim/global-denim-challenges-students-rethink-denim-design-1239508241/",
       "source": "Sourcing Journal (WWD)",
@@ -40,6 +24,22 @@
       "blurb": "Designers can now scale sustainable denim specs with proven fiber availability and quality standards.",
       "published": "Tue, 22 Dec 2026 14:00:00 +0000",
       "added": "2026-12-22"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/sj-denim/celebrities-are-giving-classic-denim-winter-refresh-1239510214/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "Winter Denim Trends Signal Market Shift Toward Timeless Silhouettes",
+      "blurb": "Seasonally-driven denim demand indicates renewed consumer interest in versatile basics worth developing for year-round collections.",
+      "published": "Wed, 23 Dec 2026 15:00:00 +0000",
+      "added": "2026-12-23"
+    },
+    {
+      "url": "https://wwd.com/sourcing-journal/sustainability/smart-calls-for-stronger-waste-management-1239508718/",
+      "source": "Sourcing Journal (WWD)",
+      "headline": "Industry Group Urges Policy Clarity on Used Clothing vs. Textile Waste",
+      "blurb": "New regulations could impact secondhand sourcing and circular design strategies if not carefully defined.",
+      "published": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "added": "2026-12-23"
     }
   ]
 }
